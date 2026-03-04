@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "itemName": "Iron Ore",
+      "itemIconPath": "Icons/iron_ore",
+      "price": 1,
+      "itemType": "Raw",
+      "isFuel": false,
+      "fuelPower": 0,
+      "fuelDuration": 0,
+      "isProcessable": true,
+      "processingType": "Smelting",
+      "resultItemId": 2,
+      "processingTime": 2.5,
+      "craftingMaterials": []
+    },
+    {
+      "id": 2,
+      "itemName": "Iron Ingot",
+      "itemIconPath": "Icons/iron_ingot",
+      "price": 3,
+      "itemType": "Processed",
+      "isFuel": false,
+      "fuelPower": 0,
+      "fuelDuration": 0,
+      "isProcessable": false,
+      "processingType": "",
+      "resultItemId": 0,
+      "processingTime": 0,
+      "craftingMaterials": []
+    }
+  ]
+}
